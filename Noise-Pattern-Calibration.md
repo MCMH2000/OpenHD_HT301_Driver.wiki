@@ -1,10 +1,15 @@
 Usually every uncooled microbolometric focal plane array suffers from unequal heat distribution.
-Therefore you can compensate the difference in temperature readings with the calibration tool:
+Also the HT301 Thermal Camera has this issue as you can see here:
+
+<img src="https://raw.githubusercontent.com/MCMH2000/OpenHD_HT301_Driver/master/pictures/uncalibrated.png" alt="uncalibrated" width="600"/>
+
+Therefore you can compensate the differences with the calibration tool:
 ```
 ht301_calibrate.py
 ```
 
-Cover the Thermal cameras fiel of view with an object with uniform temperature.
-Then execute the calibarion tool until finished.
+1. Cover the Thermal Cameras field of view with an object with uniform temperature.
+2. Then execute the calibarion tool and wait for the confirmation.
 
-The driver will load the calibration data in order to give you a correct measurement.
+The calibration data will be saved.
+The driver will load the calibration data automatically in order to give you correct measurements.
